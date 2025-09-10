@@ -1,0 +1,6 @@
+export { default as AddressModel} from './address.model'
+export { default as AmphuresModel} from './amphures.model'
+export { default as ProvicesModel} from './provinces.model'
+export { default as TambonsModel} from './tambons.model'
+export { default as CompanyModel} from './company.model'
+export { default as EmployeeModel} from './employee.model'
